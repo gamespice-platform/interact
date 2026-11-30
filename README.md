@@ -1,4 +1,4 @@
-[![Interact - GameSpice addon](docs/banner.png)](https://moddingcommunity.com/a/141-gs-interact)
+[![Interact - GameSpice addon](https://raw.githubusercontent.com/gamespice-platform/interact/main/docs/banner.png)](https://moddingcommunity.com/a/141-gs-interact)
 
 Godot 4.7+ addon for press-to-use interaction: focus selection, prompts, hold-to-use, range and line-of-sight rules, and server-validated use requests for doors, buttons, pickups and vehicles. Part of the [GameSpice](https://github.com/gamespice-platform) family. It needs only [GameSpice Core](https://github.com/gamespice-platform/core).
 
