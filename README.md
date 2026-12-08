@@ -6,10 +6,26 @@ gs-interact is a [GameSpice](https://gamespice.net) addon (MIT, built with Claud
 
 This first slice is the decisions, as pure code a client and a server share: which candidate the use key would act on, a hold-to-use state machine for a progress ring, and the server's verdict on a use request. What a use does (open the door, give the item) stays with the game.
 
-## Install
+## Install / Getting started
 
 1. Copy `addons/gs_interact/` and `addons/gs_core/` into your project.
 2. Enable gs-interact in *Project > Project Settings > Plugins*.
+
+```bash
+git clone https://github.com/gamespice-platform/interact
+cp -r interact/addons/gs_interact your-project/addons/   # then enable the plugin
+```
+
+## What it does
+
+| Class | What it does |
+| --- | --- |
+| `GSInteractConfig` | Every tunable of press-to-use interaction. |
+| `GSInteractFocus` | Chooses which thing the use key would act on. |
+| `GSInteractHold` | Hold-to-use as a small state machine with no clock of its own: the caller feeds it frame times. |
+| `GSInteractPrompt` | The text and state of the look-at prompt as a pure model: "[E] Open" while something usable is in reach, the bare label when it is locked, nothing otherwise. |
+| `GSInteractPromptView` | Draws a [GSInteractPrompt]: hidden unless there is something to say, tinted when locked. |
+| `GSInteractRequest` | The server's judgement of a use request. |
 
 ## Quick start
 
@@ -72,6 +88,10 @@ Zee's Games is a collection of games I made on GameSpice, for demonstration and 
 No shipped game uses it yet; the example scene shows it.
 
 The whole collection is at [zeesgames.com](https://zeesgames.com).
+
+## Documentation
+
+- [`docs/prompt.md`](docs/prompt.md): The use prompt.
 
 ## Status
 
