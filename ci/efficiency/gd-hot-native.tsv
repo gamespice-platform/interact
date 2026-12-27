@@ -1,0 +1,13 @@
+# gd-native
+# Baselines only shrink: scripts/<gate> --update lowers or drops entries and refuses to add.
+addons/gs_interact/core/gs_interact_config.gd::cli_prefix::hot_gdscript	1
+addons/gs_interact/core/gs_interact_config.gd::env_prefix::hot_gdscript	1
+addons/gs_interact/core/gs_interact_focus.gd::_better::hot_gdscript	9
+addons/gs_interact/core/gs_interact_focus.gd::_pick_capped::hot_gdscript	12
+addons/gs_interact/core/gs_interact_focus.gd::eligible::hot_gdscript	10
+addons/gs_interact/core/gs_interact_focus.gd::pick::hot_gdscript	11
+addons/gs_interact/core/gs_interact_hold.gd::begin::hot_gdscript	4
+addons/gs_interact/core/gs_interact_hold.gd::cancel::hot_gdscript	3
+addons/gs_interact/core/gs_interact_hold.gd::progress::hot_gdscript	5
+addons/gs_interact/core/gs_interact_hold.gd::tick::hot_gdscript	10
+addons/gs_interact/runtime/gs_interact_prompt_view.gd::show_aim::hot_gdscript	9
