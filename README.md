@@ -6,6 +6,12 @@ gs-interact is a [GameSpice](https://gamespice.net) addon (MIT, built with Claud
 
 This first slice is the decisions, as pure code a client and a server share: which candidate the use key would act on, a hold-to-use state machine for a progress ring, and the server's verdict on a use request. What a use does (open the door, give the item) stays with the game.
 
+## What it looks like
+
+![The look-at prompt, usable and locked](https://raw.githubusercontent.com/gamespice-platform/interact/main/docs/interact.jpg)
+
+The look-at prompt, usable and locked, in a demo scene with placeholder data.
+
 ## Install / Getting started
 
 1. Copy `addons/gs_interact/` and `addons/gs_core/` into your project.
